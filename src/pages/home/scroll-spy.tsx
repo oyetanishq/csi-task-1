@@ -6,7 +6,7 @@ const Circle = ({ atHere = false }) => (
 
 export default function ScrollSpy() {
 	const [whichPage, setWhichPage] = useState(0);
-	const totalPages = 4;
+	const totalPages = 3;
 
 	useEffect(() => {
 		const updateWhichPage = () => {
@@ -38,7 +38,7 @@ export default function ScrollSpy() {
 
 	return (
 		<div className="fixed z-[100] top-1/2 left-5 md:left-8 -translate-y-1/2 flex flex-col justify-center items-center gap-3">
-			{Array.from({ length: 4 }).map((_, index) => (
+			{Array.from({ length: totalPages }).map((_, index) => (
 				<Circle key={index} atHere={whichPage === index} />
 			))}
 		</div>

@@ -16,7 +16,7 @@ export default function Header() {
 					className="py-1 px-4 w-20 h-8 font-light italic text-xs flex justify-center items-center rounded-full border border-white/30 bg-white/10 backdrop-blur-sm text-white shadow-md animate-bounce cursor-pointer"
 					onClick={switchLanguage}
 				>
-					{language}
+					{language === "english" ? "hindi" : "english"}
 				</div>
 			</nav>
 		</header>

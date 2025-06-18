@@ -1,70 +1,60 @@
 import type { Content } from "@/pages/home/part";
-import { type Language } from "@/store/language";
+import radiation_truck from "/radiation_truck.png";
 
-export const ucil: { [key in Language]: Content } = {
-	english: {
-		title: "page 1",
-		description:
-			"Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo numquam voluptatum esse omnis, veniam molestiae sed doloribus excepturi voluptates nihil natus laborum necessitatibus nostrum enim architecto corrupti amet obcaecati ad. Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo numquam voluptatum esse omnis, veniam molestiae sed doloribus excepturi voluptates nihil natus laborum necessitatibus nostrum enim architecto corrupti amet obcaecati ad.",
-		context:
-			"Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo numquam voluptatum esse omnis, veniam molestiae sed doloribus excepturi voluptates nihil natus laborum necessitatibus nostrum enim architecto corrupti amet obcaecati ad. Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo numquam voluptatum esse omnis, veniam molestiae sed doloribus excepturi voluptates nihil natus laborum necessitatibus nostrum enim architecto corrupti amet obcaecati ad.",
-	},
-	hindi: {
-		title: "पृष्ठ 1",
-		description:
-			"लोरेम इप्सम डोलर सिट अमेट कंसेक्टेचर एडिपिसिसिंग एलीट। इलो न्यूमक्वाम वॉलुप्टैटम एस्से ओम्निस, वेनियम मोलेस्टिए सेड डोलोरिबस एक्सेप्टुरी वॉलुप्टेट्स निहिल नेटस लेबरम नेसेसिटेटिबस नॉस्ट्रम एनिम आर्किटेक्टो करप्टी अमेट ओबकेकाटी विज्ञापन। लोरेम इप्सम डोलर सिट अमेट कंसेक्टेचर एडिपिसिसिंग एलीट। इलो न्यूमक्वाम वॉलुप्टैटम एस्से ओम्निस, वेनियम मोलेस्टिए सेड डोलोरिबस एक्सेप्टुरी वॉलुप्टेट्स निहिल नेटस लेबरम नेसेसिटेटिबस नॉस्ट्रम एनिम आर्किटेक्टो करप्टी अमेट ओबकेकाटी विज्ञापन।",
-		context:
-			"लोरेम इप्सम डोलर सिट अमेट कंसेक्टेचर एडिपिसिसिंग एलीट। इलो न्यूमक्वाम वॉलुप्टैटम एस्से ओम्निस, वेनियम मोलेस्टिए सेड डोलोरिबस एक्सेप्टुरी वॉलुप्टेट्स निहिल नेटस लेबरम नेसेसिटेटिबस नॉस्ट्रम एनिम आर्किटेक्टो करप्टी अमेट ओबकेकाटी विज्ञापन। लोरेम इप्सम डोलर सिट अमेट कंसेक्टेचर एडिपिसिसिंग एलीट। इलो न्यूमक्वाम वॉलुप्टैटम एस्से ओम्निस, वेनियम मोलेस्टिए सेड डोलोरिबस एक्सेप्टुरी वॉलुप्टेट्स निहिल नेटस लेबरम नेसेसिटेटिबस नॉस्ट्रम एनिम आर्किटेक्टो करप्टी अमेट ओबकेकाटी विज्ञापन।",
+export const ucil: Content = {
+	image: radiation_truck,
+	data: {
+		english: {
+			title: "Uranium Corporation of India Limited",
+			description: `Uranium Corporation of India Limited, a Public Sector Enterprise under the Department of Atomic Energy, Government of India. Established in 1967, UCIL is pivotal in India's nuclear power program, being responsible for mining and processing uranium ore required for the country's Pressurised Heavy Water Reactors.`,
+			context: `UCIL's activities have had a significant socio-economic impact, particularly in the regions surrounding its mines, by generating employment, improving infrastructure, and contributing to local development. The company employs thousands of people, many from tribal communities, and has invested in community welfare initiatives such as housing, water supply, and education. UCIL follows stringent environmental and safety norms, with regular monitoring to ensure minimal impact on the surrounding environment and public health.`,
+		},
+		hindi: {
+			title: "पृष्ठ 1",
+			description:
+				"यूरेनियम कॉर्पोरेशन ऑफ इंडिया लिमिटेड, भारत सरकार के परमाणु ऊर्जा विभाग के तहत एक सार्वजनिक क्षेत्र का उद्यम है। 1967 में स्थापित, यूसीआईएल भारत के परमाणु ऊर्जा कार्यक्रम में महत्वपूर्ण भूमिका निभाता है, जो देश के दबावयुक्त भारी जल रिएक्टरों के लिए आवश्यक यूरेनियम अयस्क के खनन और प्रसंस्करण के लिए जिम्मेदार है।",
+			context:
+				"यूसीआईएल की गतिविधियों ने रोजगार सृजन, बुनियादी ढांचे में सुधार और स्थानीय विकास में योगदान देकर, विशेष रूप से इसकी खदानों के आस-पास के क्षेत्रों में महत्वपूर्ण सामाजिक-आर्थिक प्रभाव डाला है। कंपनी हजारों लोगों को रोजगार देती है, जिनमें से कई आदिवासी समुदायों से हैं, और इसने आवास, जल आपूर्ति और शिक्षा जैसी सामुदायिक कल्याण पहलों में निवेश किया है। यूसीआईएल आस-पास के पर्यावरण और सार्वजनिक स्वास्थ्य पर न्यूनतम प्रभाव सुनिश्चित करने के लिए नियमित निगरानी के साथ कड़े पर्यावरण और सुरक्षा मानदंडों का पालन करता है।",
+		},
 	},
 };
 
-export const know_your_rights: { [key in Language]: Content } = {
-	english: {
-		title: "page 2",
-		description:
-			"Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo numquam voluptatum esse omnis, veniam molestiae sed doloribus excepturi voluptates nihil natus laborum necessitatibus nostrum enim architecto corrupti amet obcaecati ad. Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo numquam voluptatum esse omnis, veniam molestiae sed doloribus excepturi voluptates nihil natus laborum necessitatibus nostrum enim architecto corrupti amet obcaecati ad.",
-		context:
-			"Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo numquam voluptatum esse omnis, veniam molestiae sed doloribus excepturi voluptates nihil natus laborum necessitatibus nostrum enim architecto corrupti amet obcaecati ad. Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo numquam voluptatum esse omnis, veniam molestiae sed doloribus excepturi voluptates nihil natus laborum necessitatibus nostrum enim architecto corrupti amet obcaecati ad.",
-	},
-	hindi: {
-		title: "पृष्ठ 2",
-		description:
-			"लोरेम इप्सम डोलर सिट अमेट कंसेक्टेचर एडिपिसिसिंग एलीट। इलो न्यूमक्वाम वॉलुप्टैटम एस्से ओम्निस, वेनियम मोलेस्टिए सेड डोलोरिबस एक्सेप्टुरी वॉलुप्टेट्स निहिल नेटस लेबरम नेसेसिटेटिबस नॉस्ट्रम एनिम आर्किटेक्टो करप्टी अमेट ओबकेकाटी विज्ञापन। लोरेम इप्सम डोलर सिट अमेट कंसेक्टेचर एडिपिसिसिंग एलीट। इलो न्यूमक्वाम वॉलुप्टैटम एस्से ओम्निस, वेनियम मोलेस्टिए सेड डोलोरिबस एक्सेप्टुरी वॉलुप्टेट्स निहिल नेटस लेबरम नेसेसिटेटिबस नॉस्ट्रम एनिम आर्किटेक्टो करप्टी अमेट ओबकेकाटी विज्ञापन।",
-		context:
-			"लोरेम इप्सम डोलर सिट अमेट कंसेक्टेचर एडिपिसिसिंग एलीट। इलो न्यूमक्वाम वॉलुप्टैटम एस्से ओम्निस, वेनियम मोलेस्टिए सेड डोलोरिबस एक्सेप्टुरी वॉलुप्टेट्स निहिल नेटस लेबरम नेसेसिटेटिबस नॉस्ट्रम एनिम आर्किटेक्टो करप्टी अमेट ओबकेकाटी विज्ञापन। लोरेम इप्सम डोलर सिट अमेट कंसेक्टेचर एडिपिसिसिंग एलीट। इलो न्यूमक्वाम वॉलुप्टैटम एस्से ओम्निस, वेनियम मोलेस्टिए सेड डोलोरिबस एक्सेप्टुरी वॉलुप्टेट्स निहिल नेटस लेबरम नेसेसिटेटिबस नॉस्ट्रम एनिम आर्किटेक्टो करप्टी अमेट ओबकेकाटी विज्ञापन।",
-	},
-};
-
-export const environmental_impact: { [key in Language]: Content } = {
-	english: {
-		title: "page 3",
-		description:
-			"Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo numquam voluptatum esse omnis, veniam molestiae sed doloribus excepturi voluptates nihil natus laborum necessitatibus nostrum enim architecto corrupti amet obcaecati ad. Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo numquam voluptatum esse omnis, veniam molestiae sed doloribus excepturi voluptates nihil natus laborum necessitatibus nostrum enim architecto corrupti amet obcaecati ad.",
-		context:
-			"Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo numquam voluptatum esse omnis, veniam molestiae sed doloribus excepturi voluptates nihil natus laborum necessitatibus nostrum enim architecto corrupti amet obcaecati ad. Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo numquam voluptatum esse omnis, veniam molestiae sed doloribus excepturi voluptates nihil natus laborum necessitatibus nostrum enim architecto corrupti amet obcaecati ad.",
-	},
-	hindi: {
-		title: "पृष्ठ 3",
-		description:
-			"लोरेम इप्सम डोलर सिट अमेट कंसेक्टेचर एडिपिसिसिंग एलीट। इलो न्यूमक्वाम वॉलुप्टैटम एस्से ओम्निस, वेनियम मोलेस्टिए सेड डोलोरिबस एक्सेप्टुरी वॉलुप्टेट्स निहिल नेटस लेबरम नेसेसिटेटिबस नॉस्ट्रम एनिम आर्किटेक्टो करप्टी अमेट ओबकेकाटी विज्ञापन। लोरेम इप्सम डोलर सिट अमेट कंसेक्टेचर एडिपिसिसिंग एलीट। इलो न्यूमक्वाम वॉलुप्टैटम एस्से ओम्निस, वेनियम मोलेस्टिए सेड डोलोरिबस एक्सेप्टुरी वॉलुप्टेट्स निहिल नेटस लेबरम नेसेसिटेटिबस नॉस्ट्रम एनिम आर्किटेक्टो करप्टी अमेट ओबकेकाटी विज्ञापन।",
-		context:
-			"लोरेम इप्सम डोलर सिट अमेट कंसेक्टेचर एडिपिसिसिंग एलीट। इलो न्यूमक्वाम वॉलुप्टैटम एस्से ओम्निस, वेनियम मोलेस्टिए सेड डोलोरिबस एक्सेप्टुरी वॉलुप्टेट्स निहिल नेटस लेबरम नेसेसिटेटिबस नॉस्ट्रम एनिम आर्किटेक्टो करप्टी अमेट ओबकेकाटी विज्ञापन। लोरेम इप्सम डोलर सिट अमेट कंसेक्टेचर एडिपिसिसिंग एलीट। इलो न्यूमक्वाम वॉलुप्टैटम एस्से ओम्निस, वेनियम मोलेस्टिए सेड डोलोरिबस एक्सेप्टुरी वॉलुप्टेट्स निहिल नेटस लेबरम नेसेसिटेटिबस नॉस्ट्रम एनिम आर्किटेक्टो करप्टी अमेट ओबकेकाटी विज्ञापन।",
+export const know_your_rights: Content = {
+	image: radiation_truck,
+	data: {
+		english: {
+			title: "Know your rights",
+			description:
+				"Knowing your rights is essential for ensuring fair treatment and dignity at the workplace. In India, employees are entitled to key rights such as fair wages, safe working conditions, protection against discrimination, and social security benefits. These rights are protected by the Constitution and various labour laws, including the Minimum Wages Act and the Occupational Safety, Health, and Working Conditions Code.",
+			context:
+				"Understanding your rights empowers you to demand just and humane working conditions, maternity benefits, and protection from unfair dismissal. Employees also have the right to participate in trade unions, receive timely payment, and enjoy equal opportunity regardless of gender, caste, or religion. Being aware of these rights helps maintain a balanced and respectful work environment for everyone.",
+		},
+		hindi: {
+			title: "पृष्ठ 2",
+			description:
+				"कार्यस्थल पर उचित व्यवहार और सम्मान सुनिश्चित करने के लिए अपने अधिकारों को जानना आवश्यक है। भारत में, कर्मचारियों को उचित वेतन, सुरक्षित कार्य परिस्थितियाँ, भेदभाव के विरुद्ध सुरक्षा और सामाजिक सुरक्षा लाभ जैसे प्रमुख अधिकार प्राप्त हैं। ये अधिकार संविधान और विभिन्न श्रम कानूनों द्वारा संरक्षित हैं, जिनमें न्यूनतम मजदूरी अधिनियम और व्यावसायिक सुरक्षा, स्वास्थ्य और कार्य परिस्थितियाँ संहिता शामिल हैं।",
+			context:
+				"अपने अधिकारों को समझना आपको न्यायपूर्ण और मानवीय कार्य स्थितियों, मातृत्व लाभ और अनुचित बर्खास्तगी से सुरक्षा की मांग करने का अधिकार देता है। कर्मचारियों को ट्रेड यूनियनों में भाग लेने, समय पर भुगतान प्राप्त करने और लिंग, जाति या धर्म की परवाह किए बिना समान अवसर का आनंद लेने का भी अधिकार है। इन अधिकारों के बारे में जागरूक होने से सभी के लिए एक संतुलित और सम्मानजनक कार्य वातावरण बनाए रखने में मदद मिलती है।",
+		},
 	},
 };
 
-export const news: { [key in Language]: Content } = {
-	english: {
-		title: "page 4",
-		description:
-			"Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo numquam voluptatum esse omnis, veniam molestiae sed doloribus excepturi voluptates nihil natus laborum necessitatibus nostrum enim architecto corrupti amet obcaecati ad. Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo numquam voluptatum esse omnis, veniam molestiae sed doloribus excepturi voluptates nihil natus laborum necessitatibus nostrum enim architecto corrupti amet obcaecati ad.",
-		context:
-			"Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo numquam voluptatum esse omnis, veniam molestiae sed doloribus excepturi voluptates nihil natus laborum necessitatibus nostrum enim architecto corrupti amet obcaecati ad. Lorem ipsum dolor sit amet consectetur adipisicing elit. Illo numquam voluptatum esse omnis, veniam molestiae sed doloribus excepturi voluptates nihil natus laborum necessitatibus nostrum enim architecto corrupti amet obcaecati ad.",
-	},
-	hindi: {
-		title: "पृष्ठ 4",
-		description:
-			"लोरेम इप्सम डोलर सिट अमेट कंसेक्टेचर एडिपिसिसिंग एलीट। इलो न्यूमक्वाम वॉलुप्टैटम एस्से ओम्निस, वेनियम मोलेस्टिए सेड डोलोरिबस एक्सेप्टुरी वॉलुप्टेट्स निहिल नेटस लेबरम नेसेसिटेटिबस नॉस्ट्रम एनिम आर्किटेक्टो करप्टी अमेट ओबकेकाटी विज्ञापन। लोरेम इप्सम डोलर सिट अमेट कंसेक्टेचर एडिपिसिसिंग एलीट। इलो न्यूमक्वाम वॉलुप्टैटम एस्से ओम्निस, वेनियम मोलेस्टिए सेड डोलोरिबस एक्सेप्टुरी वॉलुप्टेट्स निहिल नेटस लेबरम नेसेसिटेटिबस नॉस्ट्रम एनिम आर्किटेक्टो करप्टी अमेट ओबकेकाटी विज्ञापन।",
-		context:
-			"लोरेम इप्सम डोलर सिट अमेट कंसेक्टेचर एडिपिसिसिंग एलीट। इलो न्यूमक्वाम वॉलुप्टैटम एस्से ओम्निस, वेनियम मोलेस्टिए सेड डोलोरिबस एक्सेप्टुरी वॉलुप्टेट्स निहिल नेटस लेबरम नेसेसिटेटिबस नॉस्ट्रम एनिम आर्किटेक्टो करप्टी अमेट ओबकेकाटी विज्ञापन। लोरेम इप्सम डोलर सिट अमेट कंसेक्टेचर एडिपिसिसिंग एलीट। इलो न्यूमक्वाम वॉलुप्टैटम एस्से ओम्निस, वेनियम मोलेस्टिए सेड डोलोरिबस एक्सेप्टुरी वॉलुप्टेट्स निहिल नेटस लेबरम नेसेसिटेटिबस नॉस्ट्रम एनिम आर्किटेक्टो करप्टी अमेट ओबकेकाटी विज्ञापन।",
+export const environmental_impact: Content = {
+	image: radiation_truck,
+	data: {
+		english: {
+			title: "Environmental Impact",
+			description:
+				"Environmental impact refers to the effect that human activities, such as industrial operations or mining, have on the natural surroundings. Activities like uranium mining by UCIL can lead to the release of waste and effluents into air, water, and soil, potentially causing pollution and health risks for nearby communities. Environmental monitoring and management are crucial to minimize these impacts.",
+			context:
+				"UCIL employs several measures to manage environmental impact, including engineered tailings ponds, effluent treatment, and regular environmental surveillance to monitor radiation and water quality. While official reports often state that impacts are within regulatory limits, concerns remain among local residents about groundwater contamination and ecological damage, highlighting the need for strict enforcement and transparency.",
+		},
+		hindi: {
+			title: "पृष्ठ 3",
+			description:
+				"पर्यावरणीय प्रभाव से तात्पर्य मानवीय गतिविधियों, जैसे औद्योगिक संचालन या खनन, से प्राकृतिक परिवेश पर पड़ने वाले प्रभाव से है। यूसीआईएल द्वारा यूरेनियम खनन जैसी गतिविधियों से अपशिष्ट और अपशिष्ट हवा, पानी और मिट्टी में मिल सकते हैं, जिससे संभावित रूप से प्रदूषण और आस-पास के समुदायों के लिए स्वास्थ्य जोखिम पैदा हो सकता है। इन प्रभावों को कम करने के लिए पर्यावरण निगरानी और प्रबंधन महत्वपूर्ण है",
+			context:
+				"यूसीआईएल पर्यावरणीय प्रभाव को प्रबंधित करने के लिए कई उपाय अपनाता है, जिसमें इंजीनियर्ड टेलिंग तालाब, अपशिष्ट जल उपचार और विकिरण और जल गुणवत्ता की निगरानी के लिए नियमित पर्यावरणीय निगरानी शामिल है। जबकि आधिकारिक रिपोर्ट अक्सर बताती है कि प्रभाव विनियामक सीमाओं के भीतर हैं, स्थानीय निवासियों के बीच भूजल संदूषण और पारिस्थितिक क्षति के बारे में चिंता बनी हुई है, जो सख्त प्रवर्तन और पारदर्शिता की आवश्यकता पर प्रकाश डालती है",
+		},
 	},
 };
