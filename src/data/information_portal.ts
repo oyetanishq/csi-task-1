@@ -1,8 +1,10 @@
 import type { Content } from "@/pages/home/part";
-import radiation_truck from "/radiation_truck.png";
+import mask_man_image from "/mask_man.jpg";
+import know_your_rights_image from "/kyr.jpg";
+import invironmental_impact_image from "/invironmental_impact_image.jpg";
 
 export const ucil: Content = {
-	image: radiation_truck,
+	image: mask_man_image,
 	data: {
 		english: {
 			title: "Uranium Corporation of India Limited",
@@ -10,7 +12,7 @@ export const ucil: Content = {
 			context: `UCIL's activities have had a significant socio-economic impact, particularly in the regions surrounding its mines, by generating employment, improving infrastructure, and contributing to local development. The company employs thousands of people, many from tribal communities, and has invested in community welfare initiatives such as housing, water supply, and education. UCIL follows stringent environmental and safety norms, with regular monitoring to ensure minimal impact on the surrounding environment and public health.`,
 		},
 		hindi: {
-			title: "पृष्ठ 1",
+			title: "यूरेनियम कॉर्पोरेशन ऑफ इंडिया लिमिटेड",
 			description:
 				"यूरेनियम कॉर्पोरेशन ऑफ इंडिया लिमिटेड, भारत सरकार के परमाणु ऊर्जा विभाग के तहत एक सार्वजनिक क्षेत्र का उद्यम है। 1967 में स्थापित, यूसीआईएल भारत के परमाणु ऊर्जा कार्यक्रम में महत्वपूर्ण भूमिका निभाता है, जो देश के दबावयुक्त भारी जल रिएक्टरों के लिए आवश्यक यूरेनियम अयस्क के खनन और प्रसंस्करण के लिए जिम्मेदार है।",
 			context:
@@ -20,7 +22,7 @@ export const ucil: Content = {
 };
 
 export const know_your_rights: Content = {
-	image: radiation_truck,
+	image: know_your_rights_image,
 	data: {
 		english: {
 			title: "Know your rights",
@@ -30,7 +32,7 @@ export const know_your_rights: Content = {
 				"Understanding your rights empowers you to demand just and humane working conditions, maternity benefits, and protection from unfair dismissal. Employees also have the right to participate in trade unions, receive timely payment, and enjoy equal opportunity regardless of gender, caste, or religion. Being aware of these rights helps maintain a balanced and respectful work environment for everyone.",
 		},
 		hindi: {
-			title: "पृष्ठ 2",
+			title: "अपने अधिकारों को जानना",
 			description:
 				"कार्यस्थल पर उचित व्यवहार और सम्मान सुनिश्चित करने के लिए अपने अधिकारों को जानना आवश्यक है। भारत में, कर्मचारियों को उचित वेतन, सुरक्षित कार्य परिस्थितियाँ, भेदभाव के विरुद्ध सुरक्षा और सामाजिक सुरक्षा लाभ जैसे प्रमुख अधिकार प्राप्त हैं। ये अधिकार संविधान और विभिन्न श्रम कानूनों द्वारा संरक्षित हैं, जिनमें न्यूनतम मजदूरी अधिनियम और व्यावसायिक सुरक्षा, स्वास्थ्य और कार्य परिस्थितियाँ संहिता शामिल हैं।",
 			context:
@@ -40,7 +42,7 @@ export const know_your_rights: Content = {
 };
 
 export const environmental_impact: Content = {
-	image: radiation_truck,
+	image: invironmental_impact_image,
 	data: {
 		english: {
 			title: "Environmental Impact",
@@ -50,7 +52,7 @@ export const environmental_impact: Content = {
 				"UCIL employs several measures to manage environmental impact, including engineered tailings ponds, effluent treatment, and regular environmental surveillance to monitor radiation and water quality. While official reports often state that impacts are within regulatory limits, concerns remain among local residents about groundwater contamination and ecological damage, highlighting the need for strict enforcement and transparency.",
 		},
 		hindi: {
-			title: "पृष्ठ 3",
+			title: "पर्यावरणीय प्रभाव",
 			description:
 				"पर्यावरणीय प्रभाव से तात्पर्य मानवीय गतिविधियों, जैसे औद्योगिक संचालन या खनन, से प्राकृतिक परिवेश पर पड़ने वाले प्रभाव से है। यूसीआईएल द्वारा यूरेनियम खनन जैसी गतिविधियों से अपशिष्ट और अपशिष्ट हवा, पानी और मिट्टी में मिल सकते हैं, जिससे संभावित रूप से प्रदूषण और आस-पास के समुदायों के लिए स्वास्थ्य जोखिम पैदा हो सकता है। इन प्रभावों को कम करने के लिए पर्यावरण निगरानी और प्रबंधन महत्वपूर्ण है",
 			context:
