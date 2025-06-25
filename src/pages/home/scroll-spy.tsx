@@ -6,7 +6,7 @@ const Circle = ({ atHere = false }) => (
 
 export default function ScrollSpy() {
 	const [whichPage, setWhichPage] = useState(0);
-	const totalPages = 3;
+	const totalPages = 4;
 
 	useEffect(() => {
 		const updateWhichPage = () => {
