@@ -1,10 +1,12 @@
 import type { Content } from "@/pages/home/part";
 import mask_man_image from "/mask_man.jpg";
 import know_your_rights_image from "/kyr.jpg";
-import invironmental_impact_image from "/invironmental_impact_image.jpg";
+import planet_image from "/planet.jpg";
+import news_paper from "/news-paper.jpg";
 
 export const ucil: Content = {
 	image: mask_man_image,
+	gradient: "bg-gradient-to-r from-red-200 to-indigo-400",
 	data: {
 		english: {
 			title: "Uranium Corporation of India Limited",
@@ -23,26 +25,28 @@ export const ucil: Content = {
 
 export const know_your_rights: Content = {
 	image: know_your_rights_image,
+	gradient: "bg-gradient-to-r from-red-200 to-indigo-400",
 	data: {
 		english: {
 			title: "Know your rights",
 			description:
 				"Knowing your rights is essential for ensuring fair treatment and dignity at the workplace. In India, employees are entitled to key rights such as fair wages, safe working conditions, protection against discrimination, and social security benefits. These rights are protected by the Constitution and various labour laws, including the Minimum Wages Act and the Occupational Safety, Health, and Working Conditions Code.",
 			context:
-				"Understanding your rights empowers you to demand just and humane working conditions, maternity benefits, and protection from unfair dismissal. Employees also have the right to participate in trade unions, receive timely payment, and enjoy equal opportunity regardless of gender, caste, or religion. Being aware of these rights helps maintain a balanced and respectful work environment for everyone.",
+				"You have the right to safe and clean living conditions, You can request information under the Right to Information (RTI) Act, UCIL is committed to community engagement - attend public hearings, Health screenings and safety audits are conducted regularly.",
 		},
 		hindi: {
 			title: "अपने अधिकारों को जानना",
 			description:
 				"कार्यस्थल पर उचित व्यवहार और सम्मान सुनिश्चित करने के लिए अपने अधिकारों को जानना आवश्यक है। भारत में, कर्मचारियों को उचित वेतन, सुरक्षित कार्य परिस्थितियाँ, भेदभाव के विरुद्ध सुरक्षा और सामाजिक सुरक्षा लाभ जैसे प्रमुख अधिकार प्राप्त हैं। ये अधिकार संविधान और विभिन्न श्रम कानूनों द्वारा संरक्षित हैं, जिनमें न्यूनतम मजदूरी अधिनियम और व्यावसायिक सुरक्षा, स्वास्थ्य और कार्य परिस्थितियाँ संहिता शामिल हैं।",
 			context:
-				"अपने अधिकारों को समझना आपको न्यायपूर्ण और मानवीय कार्य स्थितियों, मातृत्व लाभ और अनुचित बर्खास्तगी से सुरक्षा की मांग करने का अधिकार देता है। कर्मचारियों को ट्रेड यूनियनों में भाग लेने, समय पर भुगतान प्राप्त करने और लिंग, जाति या धर्म की परवाह किए बिना समान अवसर का आनंद लेने का भी अधिकार है। इन अधिकारों के बारे में जागरूक होने से सभी के लिए एक संतुलित और सम्मानजनक कार्य वातावरण बनाए रखने में मदद मिलती है।",
+				"आपको सुरक्षित और स्वच्छ रहने की स्थिति का अधिकार है। आप सूचना का अधिकार (RTI) अधिनियम के तहत जानकारी मांग सकते हैं। यूसीआईएल समुदाय की भागीदारी के लिए प्रतिबद्ध है — सार्वजनिक सुनवाई में भाग लें। नियमित रूप से स्वास्थ्य परीक्षण और सुरक्षा निरीक्षण किए जाते हैं।",
 		},
 	},
 };
 
 export const environmental_impact: Content = {
-	image: invironmental_impact_image,
+	image: planet_image,
+	gradient: "bg-gradient-to-r from-red-200 to-teal-600",
 	data: {
 		english: {
 			title: "Environmental Impact",
@@ -60,3 +64,24 @@ export const environmental_impact: Content = {
 		},
 	},
 };
+
+export const news: Content = {
+	image: news_paper,
+	gradient: "bg-gradient-to-r from-red-200 to-teal-600",
+	data: {
+		english: {
+			title: "Recent News",
+			description:
+				"June 2025: UCIL hosted a community health camp in Jaduguda.\nMay 2025: New environmental monitoring stations installed near mining zones.\nApril 2025: UCIL wins safety excellence award from AERB.",
+			context: "",
+		},
+		hindi: {
+			title: "पर्यावरणीय प्रभाव",
+			description:
+				"जून 2025: यूसीआईएल ने जादूगुड़ा में एक स्वास्थ्य शिविर का आयोजन किया।\nमई 2025: खनन क्षेत्रों के पास नए पर्यावरण निगरानी स्टेशन लगाए गए।\nअप्रैल 2025: यूसीआईएल को AERB से सुरक्षा उत्कृष्टता पुरस्कार मिला।",
+			context: "",
+		},
+	},
+};
+
+export const data = [ucil, environmental_impact, know_your_rights, news];
