@@ -3,7 +3,7 @@ import Header from "@/components/header";
 import Part from "@/pages/home/part";
 import ScrollSpy from "@/pages/home/scroll-spy";
 
-import { environmental_impact, know_your_rights, ucil } from "@/data/information_portal";
+import { data } from "@/data/information_portal";
 
 export default function Home() {
 	return (
@@ -11,9 +11,9 @@ export default function Home() {
 			<Header />
 			<ScrollSpy />
 
-			<Part content={ucil} gradient="bg-gradient-to-r from-red-200 to-indigo-400" />
-			<Part content={know_your_rights} gradient="bg-gradient-to-r from-red-200 to-indigo-400" />
-			<Part content={environmental_impact} gradient="bg-gradient-to-r from-red-200 to-teal-600" />
+			{data.map((content, index) => (
+				<Part key={index} index={index} content={content} />
+			))}
 
 			<div className="h-16 w-full bg-black flex justify-center items-center">
 				<p className="text-gray-100 text-xs sm:text-sm">Copyright © 2025 All rights reserved</p>
